@@ -3,203 +3,396 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mariel A. — Signage Graphic Designer | Sagan</title>
+<title>Signage Graphic Designer Candidates | Sagan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--teal:#093A3E;--blue:#0099FF;--light:#f9fafb;--border:#e5e7eb;--text:#093A3E;--muted:#6b7280}
-body{font-family:'Space Grotesk',sans-serif;color:var(--text);background:#fff;line-height:1.6}
+:root{
+  --glacier:#093A3E;--dark-glacier:#062B2B;--blue:#0099FF;
+  --dandelion:#F5B800;--mint:#5CE3B0;--concord:#796AFF;
+  --white:#FFFFFF;--off-white:#F7F9F9;--border:#E4ECEC;--muted:#5C7E82;
+}
+body{font-family:'Space Grotesk',sans-serif;color:var(--glacier);background:var(--white);line-height:1.6}
 
-.hero{background:var(--teal);color:#fff;padding:3rem 2rem;text-align:center}
-.hero-label{font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:1rem}
-.hero-name{font-size:2.5rem;font-weight:700;letter-spacing:-1px;margin-bottom:.5rem}
-.hero-title{font-size:1.1rem;color:rgba(255,255,255,.8);font-weight:500;margin-bottom:1.5rem}
-.hero-tags{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.tag{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:6px 16px;font-size:13px;font-weight:600;color:#fff}
-.tag.blue{background:var(--blue);border-color:var(--blue)}
+/* NAV */
+.nav{padding:1.25rem 2rem;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border)}
+.nav-brand{font-size:15px;font-weight:700;color:var(--glacier)}
+.nav-label{font-size:12px;font-weight:600;color:var(--blue);letter-spacing:1px;text-transform:uppercase}
 
-.container{max-width:860px;margin:0 auto;padding:3rem 2rem}
-.section{margin-bottom:3rem}
-.section-title{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:1.25rem;padding-bottom:.75rem;border-bottom:2px solid var(--border)}
+/* HERO */
+.hero{background:var(--off-white);padding:4.5rem 2rem 4rem;text-align:center;border-bottom:1px solid var(--border)}
+.hero-eyebrow{font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:1.25rem}
+.hero-title{font-size:3rem;font-weight:700;color:var(--dark-glacier);letter-spacing:-1.5px;line-height:1.1;margin-bottom:.75rem}
+.hero-sub{font-size:1.05rem;color:var(--muted);font-weight:500;margin-bottom:.75rem;max-width:560px;margin-left:auto;margin-right:auto}
+.hero-note{font-size:12px;color:var(--muted);font-weight:500;margin-top:1.5rem}
 
-.summary{background:var(--light);border-left:4px solid var(--blue);border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;font-size:15px;line-height:1.8;color:var(--text)}
+/* CARDS GRID */
+.cards-wrap{max-width:900px;margin:0 auto;padding:4rem 2rem}
+.cards-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 2px 16px rgba(9,58,62,.07);transition:box-shadow .2s,transform .2s;background:var(--white);display:flex;flex-direction:column}
+.card:hover{box-shadow:0 6px 28px rgba(9,58,62,.12);transform:translateY(-2px)}
+.card-top{background:var(--blue);padding:2rem 1.75rem 1.5rem;color:#fff;min-height:210px}
+.card-initial{width:56px;height:56px;border-radius:50%;background:var(--blue);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;color:#fff;margin-bottom:1rem}
+.card-name{font-size:1.4rem;font-weight:700;letter-spacing:-.5px;margin-bottom:.25rem}
+.card-role{font-size:13px;color:rgba(255,255,255,.7);font-weight:500;margin-bottom:1rem}
+.card-tags{display:flex;gap:8px;flex-wrap:wrap}
+.ctag{padding:4px 12px;border-radius:100px;font-size:11px;font-weight:600;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.9)}
+.ctag.blue{background:var(--blue);border-color:var(--blue);color:#fff}
+.card-body{padding:1.5rem 1.75rem;flex:1;display:flex;flex-direction:column}
+.card-desc{flex:1}
+.card-desc{font-size:14px;color:var(--glacier);line-height:1.7;margin-bottom:1.25rem}
+.card-tools{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.5rem}
+.tool-pill{background:rgba(0,153,255,.07);border:1px solid rgba(0,153,255,.2);border-radius:6px;padding:4px 10px;font-size:12px;font-weight:600;color:var(--blue)}
+.btn-profile{width:100%;padding:12px;background:var(--blue);color:#fff;border:none;border-radius:10px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:.3px;transition:background .2s}
+.btn-profile:hover{background:#007ACC}
 
-.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
-.tool{background:var(--light);border:1px solid var(--border);border-radius:8px;padding:12px 16px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:10px}
-.tool-dot{width:8px;height:8px;border-radius:50%;background:var(--blue);flex-shrink:0}
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(6,43,43,.6);z-index:1000;align-items:center;justify-content:center;padding:1.5rem;backdrop-filter:blur(4px)}
+.modal-overlay.open{display:flex}
+.modal-card{background:var(--white);border-radius:16px;max-width:760px;width:100%;max-height:90vh;overflow-y:auto;box-shadow:0 24px 80px rgba(6,43,43,.25)}
+.modal-header{background:var(--blue);padding:2rem 2rem 1.75rem;color:#fff;position:sticky;top:0;z-index:1}
+.modal-close{position:absolute;top:1.25rem;right:1.25rem;background:rgba(255,255,255,.15);border:none;color:#fff;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.modal-close:hover{background:rgba(255,255,255,.25)}
+.modal-name{font-size:1.8rem;font-weight:700;letter-spacing:-.5px;margin-bottom:.25rem}
+.modal-role{font-size:14px;color:rgba(255,255,255,.75);font-weight:500;margin-bottom:1rem}
+.modal-tags{display:flex;gap:8px;flex-wrap:wrap}
+.modal-body{padding:2rem}
+.m-section{margin-bottom:2rem}
+.m-eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-bottom:.6rem}
+.m-title{font-size:1rem;font-weight:700;color:var(--dark-glacier);margin-bottom:.75rem}
+.m-text{font-size:14px;color:var(--glacier);line-height:1.75}
+.m-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.m-tool{background:var(--off-white);border:1px solid var(--border);border-radius:8px;padding:10px 14px;font-size:13px;font-weight:600;color:var(--glacier);display:flex;align-items:center;gap:8px}
+.m-dot{width:7px;height:7px;border-radius:50%;background:var(--blue);flex-shrink:0}
+.m-spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.m-spec{background:rgba(92,227,176,.07);border:1px solid rgba(92,227,176,.25);border-radius:8px;padding:9px 13px;font-size:13px;font-weight:600;color:#075E3E}
+.m-strength{background:var(--off-white);border:1px solid var(--border);border-radius:10px;padding:1rem 1.25rem;margin-bottom:10px}
+.m-strength-label{font-size:11px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.5px;margin-bottom:5px}
+.m-strength-text{font-size:13px;color:var(--glacier);line-height:1.6}
+.m-divider{height:1px;background:var(--border);margin:1.5rem 0}
+.m-exp{border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:12px}
+.m-exp-head{background:var(--off-white);padding:.9rem 1.1rem;display:flex;justify-content:space-between;align-items:center;gap:.75rem;border-bottom:1px solid var(--border)}
+.m-exp-company{font-size:14px;font-weight:700;color:var(--dark-glacier)}
+.m-exp-role{font-size:12px;color:var(--muted);margin-top:2px}
+.m-exp-badge{font-size:11px;font-weight:700;color:var(--blue);white-space:nowrap;background:rgba(0,153,255,.08);padding:4px 12px;border-radius:100px;border:1px solid rgba(0,153,255,.2);flex-shrink:0}
+.m-exp-body{padding:.9rem 1.1rem}
+.m-exp-body ul{padding-left:1.1rem;display:flex;flex-direction:column;gap:6px}
+.m-exp-body li{font-size:13px;color:var(--glacier);line-height:1.6}
+.m-qa{padding:.9rem 0;border-bottom:1px solid var(--border)}
+.m-qa:last-child{border-bottom:none}
+.m-qa-q{font-size:13px;font-weight:700;color:var(--dark-glacier);margin-bottom:.4rem}
+.m-qa-a{font-size:13px;color:var(--glacier);line-height:1.7;padding-left:.9rem;border-left:3px solid var(--blue)}
+.modal-footer{background:var(--blue);padding:1.25rem 2rem;text-align:center;font-size:13px;color:rgba(255,255,255,.9);font-weight:500}
+.modal-footer strong{color:#fff}
+.formats{display:flex;gap:6px;flex-wrap:wrap;margin-top:.75rem}
+.fmt{background:rgba(0,153,255,.07);border:1px solid rgba(0,153,255,.2);border-radius:5px;padding:3px 10px;font-size:11px;font-weight:700;color:var(--blue);font-family:monospace}
 
-.exp-card{border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:12px}
-.exp-header{background:var(--light);padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
-.exp-company{font-size:16px;font-weight:700}
-.exp-role{font-size:13px;color:var(--muted);margin-top:3px;font-weight:500}
-.exp-duration{font-size:12px;font-weight:600;color:var(--blue);white-space:nowrap;background:rgba(0,153,255,.08);padding:4px 12px;border-radius:20px;border:1px solid rgba(0,153,255,.2)}
-.exp-body{padding:1rem 1.25rem}
-.exp-body ul{padding-left:1.25rem}
-.exp-body li{font-size:14px;color:var(--text);margin-bottom:6px;line-height:1.6}
+/* FOOTER */
+.footer{background:var(--blue);color:rgba(255,255,255,.85);text-align:center;padding:2.5rem 2rem;font-size:13px;font-weight:500;line-height:1.8}
+.footer-brand{font-size:18px;font-weight:700;color:#fff;letter-spacing:-.3px;margin-bottom:.5rem}
+.footer strong{color:#fff;font-size:14px;display:block;margin-bottom:.25rem}
 
-.strengths-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.strength-card{background:var(--light);border:1px solid var(--border);border-radius:8px;padding:1rem 1.25rem}
-.strength-label{font-size:12px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
-.strength-text{font-size:13px;color:var(--text);line-height:1.6}
-
-.qa-item{border-bottom:1px solid var(--border);padding:1.25rem 0}
-.qa-item:last-child{border-bottom:none}
-.qa-q{font-size:14px;font-weight:700;color:var(--teal);margin-bottom:.5rem}
-.qa-a{font-size:14px;color:var(--text);line-height:1.7}
-
-.formats{display:flex;gap:8px;flex-wrap:wrap}
-.fmt{background:#f0f9ff;border:1px solid #bae6fd;border-radius:6px;padding:4px 12px;font-size:12px;font-weight:700;color:#0369a1;font-family:monospace}
-
-.footer{background:var(--teal);color:rgba(255,255,255,.7);text-align:center;padding:2rem;font-size:13px;font-weight:500}
-.footer strong{color:#fff}
-
-@media(max-width:600px){
-  .hero-name{font-size:1.8rem}
-  .strengths-grid{grid-template-columns:1fr}
-  .exp-header{flex-direction:column}
+@media(max-width:640px){
+  .cards-grid{grid-template-columns:1fr}
+  .hero-title{font-size:2rem}
+  .m-grid{grid-template-columns:1fr}
 }
 </style>
 </head>
 <body>
 
+<nav class="nav">
+  <span class="nav-brand">Sagan</span>
+  <span class="nav-label">Candidate Showcase</span>
+</nav>
+
 <div class="hero">
-  <div class="hero-label">Sagan Candidate Profile</div>
-  <div class="hero-name">Mariel A.</div>
-  <div class="hero-title">Signage Graphic Designer</div>
-  <div class="hero-tags">
-    <span class="tag">Philippines</span>
-    <span class="tag">~10 Years Experience</span>
-    <span class="tag blue">Signage Specialist</span>
-    <span class="tag">PST-Aligned</span>
-    <span class="tag">Client-Facing</span>
+  <div class="hero-eyebrow">Signarama · Sign Designer Candidates</div>
+  <div class="hero-title">Signage Graphic Designers</div>
+  <div class="hero-sub">Two curated candidates with signage, print, and client-facing experience. Click a profile to view full work history.</div>
+  <div class="hero-note">Contact information available through Sagan · Do not contact candidates directly</div>
+</div>
+
+<div class="cards-wrap">
+  <div class="cards-grid">
+
+    <!-- MARIEL CARD -->
+    <div class="card">
+      <div class="card-top">
+        <div class="card-initial">M</div>
+        <div class="card-name">Mariel A.</div>
+        <div class="card-role">Signage Graphic Designer</div>
+        <div class="card-tags">
+          <span class="ctag">Philippines</span>
+          <span class="ctag">~10 Yrs Experience</span>
+          <span class="ctag blue">Signage Specialist</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-desc">Nearly a decade of hands-on signage and production experience — 2D/3D build-ups, vehicle wraps, lighted signs, large-format print, and direct client communication.</div>
+        <div class="card-tools">
+          <span class="tool-pill">CorelDRAW</span>
+          <span class="tool-pill">Adobe Photoshop</span>
+          <span class="tool-pill">Large Format Print</span>
+          <span class="tool-pill">UV DTF</span>
+        </div>
+        <button class="btn-profile" onclick="openModal('mariel')">View Full Profile</button>
+      </div>
+    </div>
+
+    <!-- MALENA CARD -->
+    <div class="card">
+      <div class="card-top">
+        <div class="card-initial">M</div>
+        <div class="card-name">Malena C.</div>
+        <div class="card-role">Signage Graphic Designer</div>
+        <div class="card-tags">
+          <span class="ctag">Argentina</span>
+          <span class="ctag">Adobe CS Expert</span>
+          <span class="ctag blue">Advanced English</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-desc">Adobe Creative Suite specialist with agency, in-house, and freelance experience across branding, print, and multi-format campaigns. Methodical file prep and strong client communication.</div>
+        <div class="card-tools">
+          <span class="tool-pill">Adobe Illustrator</span>
+          <span class="tool-pill">Photoshop</span>
+          <span class="tool-pill">InDesign</span>
+          <span class="tool-pill">Canva</span>
+        </div>
+        <button class="btn-profile" onclick="openModal('malena')">View Full Profile</button>
+      </div>
+    </div>
+
   </div>
 </div>
 
-<div class="container">
-
-  <div class="section">
-    <div class="section-title">Candidate Summary</div>
-    <div class="summary">
-      Mariel brings nearly a decade of hands-on signage and graphic design experience — from concept through to production-ready files. She has designed across 2D/3D build-ups, lighted signs, vehicle wraps, wall murals, and large-format print materials. Beyond the design desk, she has handled client-facing responsibilities including sales, proofing, and project communication, making her a practical, end-to-end designer who understands what franchisees actually need.
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="section-title">Core Tools</div>
-    <div class="tools-grid">
-      <div class="tool"><span class="tool-dot"></span>CorelDRAW</div>
-      <div class="tool"><span class="tool-dot"></span>Adobe Photoshop</div>
-      <div class="tool"><span class="tool-dot"></span>Adobe Illustrator</div>
-      <div class="tool"><span class="tool-dot"></span>Large Format Printers</div>
-      <div class="tool"><span class="tool-dot"></span>Laser Cutters</div>
-      <div class="tool"><span class="tool-dot"></span>UV DTF Equipment</div>
-    </div>
-    <div style="margin-top:1rem">
-      <div class="section-title" style="margin-bottom:.75rem">File Formats</div>
-      <div class="formats">
-        <span class="fmt">.cdr</span>
-        <span class="fmt">.ai</span>
-        <span class="fmt">.jpeg</span>
-        <span class="fmt">.png</span>
-        <span class="fmt">.tiff</span>
-        <span class="fmt">.pdf</span>
+<!-- MARIEL MODAL -->
+<div class="modal-overlay" id="modal-mariel">
+  <div class="modal-card">
+    <div class="modal-header" style="position:relative">
+      <button class="modal-close" onclick="closeModal('mariel')">✕</button>
+      <div class="modal-name">Mariel A.</div>
+      <div class="modal-role">Signage Graphic Designer · Philippines · PST-Aligned</div>
+      <div class="modal-tags">
+        <span class="ctag">~10 Years Experience</span>
+        <span class="ctag blue">Signage Specialist</span>
+        <span class="ctag">Client-Facing</span>
+        <span class="ctag">Production-Ready</span>
       </div>
     </div>
-  </div>
+    <div class="modal-body">
 
-  <div class="section">
-    <div class="section-title">Work History</div>
+      <div class="m-section">
+        <div class="m-eyebrow">Summary</div>
+        <div class="m-text">Mariel brings nearly a decade of hands-on signage and graphic design experience — from concept through to production-ready files. She has designed across 2D/3D build-ups, lighted signs, vehicle wraps, wall murals, and large-format print. Beyond the design desk, she has handled client-facing sales, proofing, and project communication, making her a practical, end-to-end designer who understands what a sign shop actually needs.</div>
+      </div>
 
-    <div class="exp-card">
-      <div class="exp-header">
-        <div>
-          <div class="exp-company">The Award Shop</div>
-          <div class="exp-role">Graphic Designer → Operations &amp; Admin Manager</div>
+      <div class="m-divider"></div>
+
+      <div class="m-section">
+        <div class="m-eyebrow">Core Tools</div>
+        <div class="m-grid">
+          <div class="m-tool"><span class="m-dot"></span>CorelDRAW</div>
+          <div class="m-tool"><span class="m-dot"></span>Adobe Photoshop</div>
+          <div class="m-tool"><span class="m-dot"></span>Adobe Illustrator</div>
+          <div class="m-tool"><span class="m-dot"></span>Large Format Printers</div>
+          <div class="m-tool"><span class="m-dot"></span>Laser Cutters</div>
+          <div class="m-tool"><span class="m-dot"></span>UV DTF Equipment</div>
         </div>
-        <span class="exp-duration">~10 Years</span>
+        <div class="formats">
+          <span class="fmt">.cdr</span><span class="fmt">.ai</span><span class="fmt">.jpeg</span><span class="fmt">.png</span><span class="fmt">.tiff</span><span class="fmt">.pdf</span>
+        </div>
       </div>
-      <div class="exp-body">
-        <ul>
-          <li>Designed signage across 2D/3D build-ups, lighted signs, vehicle wraps, wall murals, and large-format print up to 4ft × 6.5ft</li>
-          <li>Prepared production-ready files for laser cutters, large format printers, and UV DTF machines</li>
-          <li>Managed client briefs from first design concept through to final approval and production handoff</li>
-          <li>Handled client-facing sales, proofing, and revision cycles — keeping clients informed at every stage</li>
-          <li>Used systematic file naming conventions (final 1, final 2, final approved) to manage revisions across multiple simultaneous projects</li>
-          <li>Performed QC checks on finished signage before client delivery</li>
-          <li>Progressed from technical design into administrative and operations management responsibilities</li>
-        </ul>
+
+      <div class="m-divider"></div>
+
+      <div class="m-section">
+        <div class="m-eyebrow">Experience</div>
+        <div class="m-exp">
+          <div class="m-exp-head">
+            <div><div class="m-exp-company">The Award Shop</div><div class="m-exp-role">Graphic Designer → Operations & Admin Manager</div></div>
+            <span class="m-exp-badge">~10 Years</span>
+          </div>
+          <div class="m-exp-body">
+            <ul>
+              <li>Designed 2D/3D build-ups, lighted signs, vehicle wraps, wall murals, and large-format print up to 4ft × 6.5ft</li>
+              <li>Prepared production-ready files for laser cutters, large format printers, and UV DTF machines</li>
+              <li>Managed client briefs from first concept through approval to production handoff with full QC</li>
+              <li>Handled client-facing sales, proofing, and revision cycles with consistent follow-through</li>
+              <li>Systematic file naming (final 1, final 2, final approved) across multiple simultaneous projects</li>
+              <li>Progressed from technical design into administrative and operations management</li>
+            </ul>
+          </div>
+        </div>
       </div>
+
+      <div class="m-divider"></div>
+
+      <div class="m-section">
+        <div class="m-eyebrow">Signage Specialisms</div>
+        <div class="m-spec-grid">
+          <div class="m-spec">2D & 3D Build-Up Signs</div>
+          <div class="m-spec">Lighted / Illuminated Signs</div>
+          <div class="m-spec">Vehicle Wraps</div>
+          <div class="m-spec">Wall Murals</div>
+          <div class="m-spec">Large Format Print</div>
+          <div class="m-spec">Tarpaulins & Banners</div>
+          <div class="m-spec">Acrylic Signs</div>
+          <div class="m-spec">Custom Print Materials</div>
+        </div>
+      </div>
+
+      <div class="m-divider"></div>
+
+      <div class="m-section">
+        <div class="m-eyebrow">Key Strengths</div>
+        <div class="m-strength"><div class="m-strength-label">Production-Ready Precision</div><div class="m-strength-text">Thorough pre-production checks on size, resolution, colour accuracy, and operator instructions before every file handoff.</div></div>
+        <div class="m-strength"><div class="m-strength-label">Client Communication</div><div class="m-strength-text">Experienced with real client feedback, proofing cycles, and approvals. Knows the difference between what a client asks for and what actually works.</div></div>
+        <div class="m-strength"><div class="m-strength-label">Sales-Adjacent Instinct</div><div class="m-strength-text">Has directly helped clients choose the right signage solution based on placement, budget, and specs — comfortable as both designer and advisor.</div></div>
+      </div>
+
+      <div class="m-divider"></div>
+
+      <div class="m-section">
+        <div class="m-eyebrow">Interview Highlights</div>
+        <div class="m-qa"><div class="m-qa-q">How do you take a brief from client to production-ready file?</div><div class="m-qa-a">"I take the client's design or preferences, create options for review, get approval, then prepare the production-ready layout with full instructions for the technical operator. Once production is complete, I perform a quality check before delivery."</div></div>
+        <div class="m-qa"><div class="m-qa-q">How do you manage revisions and keep files organised?</div><div class="m-qa-a">"I listen carefully to minimise revisions. I name files sequentially — final 1, final 2, final 3 — and label the approved version clearly. Nothing goes to production without a clear file name."</div></div>
+        <div class="m-qa"><div class="m-qa-q">How does your design knowledge help clients choose the right solution?</div><div class="m-qa-a">"When a client asks for signage, I ask about placement, whether they want it lighted, and their preferences — so I can guide them to what actually works for their space and budget."</div></div>
+      </div>
+
     </div>
+    <div class="modal-footer"><strong>Contact information available through Sagan</strong> · Do not contact directly</div>
   </div>
+</div>
 
-  <div class="section">
-    <div class="section-title">Signage Specialisms</div>
-    <div class="tools-grid">
-      <div class="tool"><span class="tool-dot"></span>2D &amp; 3D Build-Up Signs</div>
-      <div class="tool"><span class="tool-dot"></span>Lighted / Illuminated Signs</div>
-      <div class="tool"><span class="tool-dot"></span>Vehicle Wraps</div>
-      <div class="tool"><span class="tool-dot"></span>Wall Murals</div>
-      <div class="tool"><span class="tool-dot"></span>Large Format Print</div>
-      <div class="tool"><span class="tool-dot"></span>Tarpaulins &amp; Banners</div>
-      <div class="tool"><span class="tool-dot"></span>Acrylic Signs</div>
-      <div class="tool"><span class="tool-dot"></span>Custom Print Materials</div>
+<!-- MALENA MODAL -->
+<div class="modal-overlay" id="modal-malena">
+  <div class="modal-card">
+    <div class="modal-header" style="position:relative">
+      <button class="modal-close" onclick="closeModal('malena')">✕</button>
+      <div class="modal-name">Malena C.</div>
+      <div class="modal-role">Signage Graphic Designer · Argentina · Advanced English</div>
+      <div class="modal-tags">
+        <span class="ctag">Adobe CS Expert</span>
+        <span class="ctag blue">Advanced English</span>
+        <span class="ctag">Agency Experience</span>
+        <span class="ctag">Brand Guidelines</span>
+      </div>
     </div>
+    <div class="modal-body">
+
+      <div class="m-section">
+        <div class="m-eyebrow">Summary</div>
+        <div class="m-text">Malena is an Adobe Creative Suite specialist with structured design experience across remote agencies, in-house design departments, and freelance projects. She brings methodical file preparation, strong brand discipline, and the ability to scale a core concept across multiple formats while maintaining full visual consistency. Fully proficient in English, she communicates directly and clearly with clients throughout the design process.</div>
+      </div>
+
+      <div class="m-divider"></div>
+
+      <div class="m-section">
+        <div class="m-eyebrow">Core Tools</div>
+        <div class="m-grid">
+          <div class="m-tool"><span class="m-dot"></span>Adobe Illustrator</div>
+          <div class="m-tool"><span class="m-dot"></span>Adobe Photoshop</div>
+          <div class="m-tool"><span class="m-dot"></span>Adobe InDesign</div>
+          <div class="m-tool"><span class="m-dot"></span>Canva</div>
+          <div class="m-tool"><span class="m-dot"></span>Google Workspace</div>
+          <div class="m-tool"><span class="m-dot"></span>Windows Production Setup</div>
+        </div>
+      </div>
+
+      <div class="m-divider"></div>
+
+      <div class="m-section">
+        <div class="m-eyebrow">Experience</div>
+        <div class="m-exp">
+          <div class="m-exp-head">
+            <div><div class="m-exp-company">We Are NZ (Remote Agency)</div><div class="m-exp-role">Graphic Designer</div></div>
+            <span class="m-exp-badge">Remote</span>
+          </div>
+          <div class="m-exp-body">
+            <ul>
+              <li>Designed multi-format social media campaigns across Instagram, LinkedIn, and Facebook</li>
+              <li>Developed base designs scalable across formats while maintaining full visual consistency</li>
+              <li>Collaborated with marketing team to align creative outputs with seasonal sales goals</li>
+              <li>Managed high-volume client feedback cycles using single-document revision workflows</li>
+            </ul>
+          </div>
+        </div>
+        <div class="m-exp">
+          <div class="m-exp-head">
+            <div><div class="m-exp-company">Freelance & Agency Projects</div><div class="m-exp-role">Graphic Designer — Branding, Print & Campaigns</div></div>
+            <span class="m-exp-badge">Ongoing</span>
+          </div>
+          <div class="m-exp-body">
+            <ul>
+              <li>Created full product catalog for a printing and packaging business — concept to final file</li>
+              <li>Designed within strict brand manuals; always presented a compliant version and a creative alternative</li>
+              <li>Print checklist: quality checks on photos, RGB/color profile validation, output configuration review</li>
+              <li>Handles typography, layout, and color testing with physical print proofs before sign-off</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="m-divider"></div>
+
+      <div class="m-section">
+        <div class="m-eyebrow">Key Strengths</div>
+        <div class="m-strength"><div class="m-strength-label">Adobe Creative Suite Depth</div><div class="m-strength-text">Fully proficient in Illustrator, Photoshop, and InDesign — the standard toolkit for professional signage and print design.</div></div>
+        <div class="m-strength"><div class="m-strength-label">Brand Discipline</div><div class="m-strength-text">Experience working within strict brand manuals while still offering creative alternatives. Knows how to stay compliant and still produce something great.</div></div>
+        <div class="m-strength"><div class="m-strength-label">Organised File Management</div><div class="m-strength-text">Centralises all revisions in a single document rather than multiple file versions — clean, clear handoffs every time.</div></div>
+        <div class="m-strength"><div class="m-strength-label">Advanced English</div><div class="m-strength-text">Communicates directly with clients and teams in English — no intermediary needed for briefings, proofing, or approvals.</div></div>
+      </div>
+
+      <div class="m-divider"></div>
+
+      <div class="m-section">
+        <div class="m-eyebrow">Interview Highlights</div>
+        <div class="m-qa"><div class="m-qa-q">How do you balance creativity with strict brand guidelines?</div><div class="m-qa-a">"I read the manual thoroughly and create two options — one that strictly adheres to the guidelines, and one aligned but with more creative vision. My approach is to respect the brand while offering an alternative that still fits but adds a unique touch."</div></div>
+        <div class="m-qa"><div class="m-qa-q">What's your checklist before sending a file to print?</div><div class="m-qa-a">"I check the design for accuracy, ensure photos are good quality, verify colours are correct, check RGB settings, and review the printing method. This thorough check helps avoid errors before anything goes to production."</div></div>
+        <div class="m-qa"><div class="m-qa-q">How do you manage multiple formats for the same campaign?</div><div class="m-qa-a">"I start with a base design that can be adapted across formats. Before finalising I make sure all versions are consistent and could be used interchangeably — being detail-oriented is what makes it work."</div></div>
+        <div class="m-qa"><div class="m-qa-q">How do you explain design decisions to non-designers?</div><div class="m-qa-a">"I simplify my language — I say 'letters' instead of 'typography'. I avoid jargon and focus on how the design aligns with the brand. That helps clients feel comfortable and understand why decisions were made."</div></div>
+      </div>
+
+    </div>
+    <div class="modal-footer"><strong>Contact information available through Sagan</strong> · Do not contact directly</div>
   </div>
-
-  <div class="section">
-    <div class="section-title">Key Strengths</div>
-    <div class="strengths-grid">
-      <div class="strength-card">
-        <div class="strength-label">Production-Ready Precision</div>
-        <div class="strength-text">Thorough pre-production checks — size, resolution, colour accuracy, and operator instructions — before every file handoff.</div>
-      </div>
-      <div class="strength-card">
-        <div class="strength-label">Client Communication</div>
-        <div class="strength-text">Experienced handling real client feedback, proofing cycles, and approvals. Understands the difference between what a client asks for and what actually works.</div>
-      </div>
-      <div class="strength-card">
-        <div class="strength-label">Deadline Management</div>
-        <div class="strength-text">Uses a first-in, first-out system with built-in buffer time to absorb machine issues or late-stage changes without missing delivery dates.</div>
-      </div>
-      <div class="strength-card">
-        <div class="strength-label">Sales-Adjacent Instinct</div>
-        <div class="strength-text">Has directly helped clients choose the right signage solution based on placement, budget, and specs — comfortable as both designer and advisor.</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="section">
-    <div class="section-title">Interview Highlights</div>
-
-    <div class="qa-item">
-      <div class="qa-q">How do you take a brief from the client all the way to a production-ready file?</div>
-      <div class="qa-a">"I take the client's design or preferences, create options for review, get approval, then prepare the production-ready layout with full instructions for the technical operator. Once production is complete, I perform a quality check before delivery."</div>
-    </div>
-
-    <div class="qa-item">
-      <div class="qa-q">How do you manage revisions and keep files organised?</div>
-      <div class="qa-a">"I listen carefully to minimise revisions. I name files sequentially — final 1, final 2, final 3 — and label the approved version clearly. Nothing goes to production without a clear file name."</div>
-    </div>
-
-    <div class="qa-item">
-      <div class="qa-q">What do you check before sending a file to print?</div>
-      <div class="qa-a">"Size, resolution, colour accuracy — and I label files clearly for the cutting operator so there's no confusion on the floor."</div>
-    </div>
-
-    <div class="qa-item">
-      <div class="qa-q">Can you give an example of how your design knowledge helped a client choose the right solution?</div>
-      <div class="qa-a">"When a client asks for signage, I ask about placement, whether they want it lighted, and their preferences — so I can guide them to what actually works for their space and budget, not just what they initially asked for."</div>
-    </div>
-  </div>
-
 </div>
 
 <div class="footer">
-  <strong>Contact information available through Sagan</strong><br>
-  Do not contact this candidate directly · All enquiries via kerrilin.w@getsagan.com
+  <div class="footer-brand">Sagan</div>
+  <strong>Contact information available through Sagan</strong>
+  Do not contact candidates directly · All enquiries via kerrilin.w@getsagan.com
 </div>
 
+<script>
+function openModal(id){
+  document.getElementById('modal-'+id).classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(id){
+  document.getElementById('modal-'+id).classList.remove('open');
+  document.body.style.overflow='';
+}
+document.querySelectorAll('.modal-overlay').forEach(function(el){
+  el.addEventListener('click',function(e){
+    if(e.target===el){
+      el.classList.remove('open');
+      document.body.style.overflow='';
+    }
+  });
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){
+    document.querySelectorAll('.modal-overlay.open').forEach(function(el){
+      el.classList.remove('open');
+      document.body.style.overflow='';
+    });
+  }
+});
+</script>
 </body>
 </html>
