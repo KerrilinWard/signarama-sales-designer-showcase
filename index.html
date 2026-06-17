@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mariel A. — Signage Graphic Designer | Sagan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--teal:#093A3E;--blue:#0099FF;--light:#f9fafb;--border:#e5e7eb;--text:#093A3E;--muted:#6b7280}
+body{font-family:'Space Grotesk',sans-serif;color:var(--text);background:#fff;line-height:1.6}
+
+.hero{background:var(--teal);color:#fff;padding:3rem 2rem;text-align:center}
+.hero-label{font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:1rem}
+.hero-name{font-size:2.5rem;font-weight:700;letter-spacing:-1px;margin-bottom:.5rem}
+.hero-title{font-size:1.1rem;color:rgba(255,255,255,.8);font-weight:500;margin-bottom:1.5rem}
+.hero-tags{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.tag{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:6px 16px;font-size:13px;font-weight:600;color:#fff}
+.tag.blue{background:var(--blue);border-color:var(--blue)}
+
+.container{max-width:860px;margin:0 auto;padding:3rem 2rem}
+.section{margin-bottom:3rem}
+.section-title{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:1.25rem;padding-bottom:.75rem;border-bottom:2px solid var(--border)}
+
+.summary{background:var(--light);border-left:4px solid var(--blue);border-radius:0 8px 8px 0;padding:1.25rem 1.5rem;font-size:15px;line-height:1.8;color:var(--text)}
+
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.tool{background:var(--light);border:1px solid var(--border);border-radius:8px;padding:12px 16px;font-size:13px;font-weight:600;display:flex;align-items:center;gap:10px}
+.tool-dot{width:8px;height:8px;border-radius:50%;background:var(--blue);flex-shrink:0}
+
+.exp-card{border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-bottom:12px}
+.exp-header{background:var(--light);padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem}
+.exp-company{font-size:16px;font-weight:700}
+.exp-role{font-size:13px;color:var(--muted);margin-top:3px;font-weight:500}
+.exp-duration{font-size:12px;font-weight:600;color:var(--blue);white-space:nowrap;background:rgba(0,153,255,.08);padding:4px 12px;border-radius:20px;border:1px solid rgba(0,153,255,.2)}
+.exp-body{padding:1rem 1.25rem}
+.exp-body ul{padding-left:1.25rem}
+.exp-body li{font-size:14px;color:var(--text);margin-bottom:6px;line-height:1.6}
+
+.strengths-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.strength-card{background:var(--light);border:1px solid var(--border);border-radius:8px;padding:1rem 1.25rem}
+.strength-label{font-size:12px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.strength-text{font-size:13px;color:var(--text);line-height:1.6}
+
+.qa-item{border-bottom:1px solid var(--border);padding:1.25rem 0}
+.qa-item:last-child{border-bottom:none}
+.qa-q{font-size:14px;font-weight:700;color:var(--teal);margin-bottom:.5rem}
+.qa-a{font-size:14px;color:var(--text);line-height:1.7}
+
+.formats{display:flex;gap:8px;flex-wrap:wrap}
+.fmt{background:#f0f9ff;border:1px solid #bae6fd;border-radius:6px;padding:4px 12px;font-size:12px;font-weight:700;color:#0369a1;font-family:monospace}
+
+.footer{background:var(--teal);color:rgba(255,255,255,.7);text-align:center;padding:2rem;font-size:13px;font-weight:500}
+.footer strong{color:#fff}
+
+@media(max-width:600px){
+  .hero-name{font-size:1.8rem}
+  .strengths-grid{grid-template-columns:1fr}
+  .exp-header{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-label">Sagan Candidate Profile</div>
+  <div class="hero-name">Mariel A.</div>
+  <div class="hero-title">Signage Graphic Designer</div>
+  <div class="hero-tags">
+    <span class="tag">Philippines</span>
+    <span class="tag">~10 Years Experience</span>
+    <span class="tag blue">Signage Specialist</span>
+    <span class="tag">PST-Aligned</span>
+    <span class="tag">Client-Facing</span>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="section">
+    <div class="section-title">Candidate Summary</div>
+    <div class="summary">
+      Mariel brings nearly a decade of hands-on signage and graphic design experience — from concept through to production-ready files. She has designed across 2D/3D build-ups, lighted signs, vehicle wraps, wall murals, and large-format print materials. Beyond the design desk, she has handled client-facing responsibilities including sales, proofing, and project communication, making her a practical, end-to-end designer who understands what franchisees actually need.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Core Tools</div>
+    <div class="tools-grid">
+      <div class="tool"><span class="tool-dot"></span>CorelDRAW</div>
+      <div class="tool"><span class="tool-dot"></span>Adobe Photoshop</div>
+      <div class="tool"><span class="tool-dot"></span>Adobe Illustrator</div>
+      <div class="tool"><span class="tool-dot"></span>Large Format Printers</div>
+      <div class="tool"><span class="tool-dot"></span>Laser Cutters</div>
+      <div class="tool"><span class="tool-dot"></span>UV DTF Equipment</div>
+    </div>
+    <div style="margin-top:1rem">
+      <div class="section-title" style="margin-bottom:.75rem">File Formats</div>
+      <div class="formats">
+        <span class="fmt">.cdr</span>
+        <span class="fmt">.ai</span>
+        <span class="fmt">.jpeg</span>
+        <span class="fmt">.png</span>
+        <span class="fmt">.tiff</span>
+        <span class="fmt">.pdf</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Work History</div>
+
+    <div class="exp-card">
+      <div class="exp-header">
+        <div>
+          <div class="exp-company">The Award Shop</div>
+          <div class="exp-role">Graphic Designer → Operations &amp; Admin Manager</div>
+        </div>
+        <span class="exp-duration">~10 Years</span>
+      </div>
+      <div class="exp-body">
+        <ul>
+          <li>Designed signage across 2D/3D build-ups, lighted signs, vehicle wraps, wall murals, and large-format print up to 4ft × 6.5ft</li>
+          <li>Prepared production-ready files for laser cutters, large format printers, and UV DTF machines</li>
+          <li>Managed client briefs from first design concept through to final approval and production handoff</li>
+          <li>Handled client-facing sales, proofing, and revision cycles — keeping clients informed at every stage</li>
+          <li>Used systematic file naming conventions (final 1, final 2, final approved) to manage revisions across multiple simultaneous projects</li>
+          <li>Performed QC checks on finished signage before client delivery</li>
+          <li>Progressed from technical design into administrative and operations management responsibilities</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Signage Specialisms</div>
+    <div class="tools-grid">
+      <div class="tool"><span class="tool-dot"></span>2D &amp; 3D Build-Up Signs</div>
+      <div class="tool"><span class="tool-dot"></span>Lighted / Illuminated Signs</div>
+      <div class="tool"><span class="tool-dot"></span>Vehicle Wraps</div>
+      <div class="tool"><span class="tool-dot"></span>Wall Murals</div>
+      <div class="tool"><span class="tool-dot"></span>Large Format Print</div>
+      <div class="tool"><span class="tool-dot"></span>Tarpaulins &amp; Banners</div>
+      <div class="tool"><span class="tool-dot"></span>Acrylic Signs</div>
+      <div class="tool"><span class="tool-dot"></span>Custom Print Materials</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Key Strengths</div>
+    <div class="strengths-grid">
+      <div class="strength-card">
+        <div class="strength-label">Production-Ready Precision</div>
+        <div class="strength-text">Thorough pre-production checks — size, resolution, colour accuracy, and operator instructions — before every file handoff.</div>
+      </div>
+      <div class="strength-card">
+        <div class="strength-label">Client Communication</div>
+        <div class="strength-text">Experienced handling real client feedback, proofing cycles, and approvals. Understands the difference between what a client asks for and what actually works.</div>
+      </div>
+      <div class="strength-card">
+        <div class="strength-label">Deadline Management</div>
+        <div class="strength-text">Uses a first-in, first-out system with built-in buffer time to absorb machine issues or late-stage changes without missing delivery dates.</div>
+      </div>
+      <div class="strength-card">
+        <div class="strength-label">Sales-Adjacent Instinct</div>
+        <div class="strength-text">Has directly helped clients choose the right signage solution based on placement, budget, and specs — comfortable as both designer and advisor.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Interview Highlights</div>
+
+    <div class="qa-item">
+      <div class="qa-q">How do you take a brief from the client all the way to a production-ready file?</div>
+      <div class="qa-a">"I take the client's design or preferences, create options for review, get approval, then prepare the production-ready layout with full instructions for the technical operator. Once production is complete, I perform a quality check before delivery."</div>
+    </div>
+
+    <div class="qa-item">
+      <div class="qa-q">How do you manage revisions and keep files organised?</div>
+      <div class="qa-a">"I listen carefully to minimise revisions. I name files sequentially — final 1, final 2, final 3 — and label the approved version clearly. Nothing goes to production without a clear file name."</div>
+    </div>
+
+    <div class="qa-item">
+      <div class="qa-q">What do you check before sending a file to print?</div>
+      <div class="qa-a">"Size, resolution, colour accuracy — and I label files clearly for the cutting operator so there's no confusion on the floor."</div>
+    </div>
+
+    <div class="qa-item">
+      <div class="qa-q">Can you give an example of how your design knowledge helped a client choose the right solution?</div>
+      <div class="qa-a">"When a client asks for signage, I ask about placement, whether they want it lighted, and their preferences — so I can guide them to what actually works for their space and budget, not just what they initially asked for."</div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <strong>Contact information available through Sagan</strong><br>
+  Do not contact this candidate directly · All enquiries via kerrilin.w@getsagan.com
+</div>
+
+</body>
+</html>
